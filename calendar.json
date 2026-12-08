@@ -791,5 +791,19 @@
       "carrosseis/firecrawl-faq/06.jpg"
     ],
     "caption": "Pode parecer estranho, mas o FAQ que você precisa já está espalhado pelo seu site. O Firecrawl ajuda a montar.\n\nComo fazer:\n1. Escolha três páginas: serviços, contato e políticas, as que você já manda para os clientes\n2. Extraia o conteúdo com o Firecrawl e guarde o texto junto com a página de origem\n3. Peça à IA perguntas e respostas curtas, cada uma com link, e confira cada resposta, principalmente horários, prazos e políticas\n\nSeu atendimento repete as mesmas dúvidas? Salve para montar o FAQ do seu site.\n\nQuer um site com FAQ que responde por você? Mande \"ÓRBITA\" por DM.\n\n#orbitalabs #firecrawl #faq #atendimento #sitesparaempresas #automacao"
+  },
+  {
+    "id": "2026-12-17-carrossel-claude-sheets",
+    "publish_at": "2026-12-17T17:30:00-03:00",
+    "title": "Carrossel: Quem você chamaria primeiro? (Claude Sheets)",
+    "images": [
+      "carrosseis/claude-sheets/01.jpg",
+      "carrosseis/claude-sheets/02.jpg",
+      "carrosseis/claude-sheets/03.jpg",
+      "carrosseis/claude-sheets/04.jpg",
+      "carrosseis/claude-sheets/05.jpg",
+      "carrosseis/claude-sheets/06.jpg"
+    ],
+    "caption": "Quem você chamaria primeiro? Uma fila de retornos organizada responde isso antes de você abrir as mensagens.\n\nComo montar no Claude Sheets:\n1. Crie uma linha por orçamento: cliente, valor, status, último contato e dia combinado para responder\n2. Peça uma ordem de prioridade, começando pelos retornos vencidos e por quem já pediu resposta. Defina o critério com clareza\n3. Revise a ordem, defina a próxima ação por contato e atualize o status assim que responder\n\nQuem entra na sua lista de hoje? Salve para montar a fila antes de abrir as mensagens.\n\nQuer um sistema que organiza seus orçamentos e lembra de cada retorno? Mande \"ÓRBITA\" por DM.\n\n#orbitalabs #planilha #claudesheets #gestaodeorcamentos #organizacao #automacao"
   }
 ]
