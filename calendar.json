@@ -763,5 +763,19 @@
       "carrosseis/claude-mem/06.jpg"
     ],
     "caption": "Quer ver se ela lembra? Um teste simples mostra o que o Claude Mem guardou do projeto.\n\nComo fazer:\n1. Registre três decisões de um projeto de exemplo: público, paleta e próxima entrega\n2. Feche a sessão original e abra uma nova, com o Claude Mem configurado\n3. Pergunte quais decisões já foram tomadas e compare a resposta com suas anotações, item por item\n\nMarque o que voltou certo e corrija o que veio incompleto.\n\nVocê repetiria menos briefing? Salve para fazer o teste no seu próximo projeto.\n\nQuer um fluxo de trabalho com IA que não começa do zero toda vez? Mande \"ÓRBITA\" por DM.\n\n#orbitalabs #claudemem #ia #produtividade #automacao #fluxodetrabalho"
+  },
+  {
+    "id": "2026-12-15-carrossel-plannotator",
+    "publish_at": "2026-12-15T17:30:00-03:00",
+    "title": "Carrossel: Para de mandar a IA programar (Plannotator)",
+    "images": [
+      "carrosseis/plannotator/01.jpg",
+      "carrosseis/plannotator/02.jpg",
+      "carrosseis/plannotator/03.jpg",
+      "carrosseis/plannotator/04.jpg",
+      "carrosseis/plannotator/05.jpg",
+      "carrosseis/plannotator/06.jpg"
+    ],
+    "caption": "Para de mandar a IA programar sem revisar o plano. O erro pode estar nele, antes do primeiro código.\n\nComo fazer com o Plannotator:\n1. Peça o plano e a descrição do fluxo. Exemplo: o que acontece se o horário já estiver reservado?\n2. Comente na etapa exata e descreva a condição que faltou\n3. Revise a nova versão, confirme que a IA tratou o caso e preservou as etapas certas, e só então libere a execução\n\nCorrigir uma linha do plano custa muito menos do que desfazer código pronto.\n\nVai pedir uma mudança no app? Salve para revisar o próximo plano antes de executar.\n\nQuer um app ou sistema desenvolvido com processo e revisão? Mande \"ÓRBITA\" por DM.\n\n#orbitalabs #plannotator #programacaocomia #desenvolvimentodeapps #ia #produtosdigitais"
   }
 ]
