@@ -628,5 +628,15 @@
       "stories/Dia-34/03.jpg",
       "stories/Dia-34/04.jpg"
     ]
+  },
+  {
+    "id": "2026-12-13",
+    "publish_at": "2026-12-13T09:00:00-03:00",
+    "images": [
+      "stories/Dia-35/01.jpg",
+      "stories/Dia-35/02.jpg",
+      "stories/Dia-35/03.jpg",
+      "stories/Dia-35/04.jpg"
+    ]
   }
 ]
