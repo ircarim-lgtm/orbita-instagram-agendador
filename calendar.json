@@ -777,5 +777,19 @@
       "carrosseis/plannotator/06.jpg"
     ],
     "caption": "Para de mandar a IA programar sem revisar o plano. O erro pode estar nele, antes do primeiro código.\n\nComo fazer com o Plannotator:\n1. Peça o plano e a descrição do fluxo. Exemplo: o que acontece se o horário já estiver reservado?\n2. Comente na etapa exata e descreva a condição que faltou\n3. Revise a nova versão, confirme que a IA tratou o caso e preservou as etapas certas, e só então libere a execução\n\nCorrigir uma linha do plano custa muito menos do que desfazer código pronto.\n\nVai pedir uma mudança no app? Salve para revisar o próximo plano antes de executar.\n\nQuer um app ou sistema desenvolvido com processo e revisão? Mande \"ÓRBITA\" por DM.\n\n#orbitalabs #plannotator #programacaocomia #desenvolvimentodeapps #ia #produtosdigitais"
+  },
+  {
+    "id": "2026-12-16-carrossel-firecrawl-faq",
+    "publish_at": "2026-12-16T17:30:00-03:00",
+    "title": "Carrossel: Pode parecer estranho, mas... (Firecrawl FAQ)",
+    "images": [
+      "carrosseis/firecrawl-faq/01.jpg",
+      "carrosseis/firecrawl-faq/02.jpg",
+      "carrosseis/firecrawl-faq/03.jpg",
+      "carrosseis/firecrawl-faq/04.jpg",
+      "carrosseis/firecrawl-faq/05.jpg",
+      "carrosseis/firecrawl-faq/06.jpg"
+    ],
+    "caption": "Pode parecer estranho, mas o FAQ que você precisa já está espalhado pelo seu site. O Firecrawl ajuda a montar.\n\nComo fazer:\n1. Escolha três páginas: serviços, contato e políticas, as que você já manda para os clientes\n2. Extraia o conteúdo com o Firecrawl e guarde o texto junto com a página de origem\n3. Peça à IA perguntas e respostas curtas, cada uma com link, e confira cada resposta, principalmente horários, prazos e políticas\n\nSeu atendimento repete as mesmas dúvidas? Salve para montar o FAQ do seu site.\n\nQuer um site com FAQ que responde por você? Mande \"ÓRBITA\" por DM.\n\n#orbitalabs #firecrawl #faq #atendimento #sitesparaempresas #automacao"
   }
 ]
